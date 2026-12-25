@@ -1,0 +1,4 @@
+late_delivery_bucket,total_subscribers,churned_subscribers,churn_rate_pct,avg_support_tickets_30d,monthly_revenue_lost_inr
+0,10277,777,7.56,0.15,3957209.41
+1-2,9519,2799,29.4,0.77,13365611.83
+3+,4704,3791,80.59,1.9,15458004.85

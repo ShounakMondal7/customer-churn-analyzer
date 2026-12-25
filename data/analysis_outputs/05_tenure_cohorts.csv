@@ -1,0 +1,4 @@
+tenure_cohort,total_subscribers,churned_subscribers,churn_rate_pct,avg_monthly_orders,monthly_revenue_lost_inr
+1-3m (New),2416,881,36.47,9.01,3988389.31
+4-12m (Mid),11079,3565,32.18,9.01,16000172.96
+13-24m (Loyal),11005,2921,26.54,9.03,12792263.82

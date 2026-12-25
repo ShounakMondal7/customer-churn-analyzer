@@ -1,0 +1,4 @@
+plan_type,total_subscribers,churned_subscribers,churn_rate_pct,avg_tenure_months,monthly_revenue_lost_inr,total_monthly_revenue_inr
+Monthly ₹199,13426,4642,34.57,9.54,21054766.25,69314195.08
+Quarterly ₹499,6924,1840,26.57,12.57,7989842.25,35633263.84
+Annual ₹1499,4150,885,21.33,16.38,3736217.59,21061116.54

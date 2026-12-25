@@ -1,0 +1,4 @@
+risk_tier,active_customers,pct_of_active_base,avg_risk_score,monthly_revenue_at_risk_inr
+High Risk,1696,9.9,71.4,7958858.23
+Medium Risk,5806,33.89,42.5,29810794.53
+Low Risk,9631,56.21,15.9,55458096.61
